@@ -4,7 +4,7 @@
 
 Third-year B.E. Electronics and Telecommunication Engineering student at Dayananda Sagar College of Engineering (2028), Bengaluru. I build software that connects useful AI capabilities with reliable APIs, evidence, tests and explicit failure handling.
 
-**Open to paid engineering internships.**
+**Open to paid engineering internships · Bengaluru / remote**
 
 [Portfolio](https://raj-aryan-portfolio-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/raj-aryan-20aa32394/) · [Selected projects](#selected-projects)
 
@@ -14,7 +14,7 @@ Third-year B.E. Electronics and Telecommunication Engineering student at Dayanan
 | --- | --- |
 | [VendorProof AI — document processing and worker architecture](#vendorproof-ai) | [AEGIS — incident diagnosis and evaluation](#aegis) |
 | [GraphOne — asynchronous ingestion](#graphone) | [IS Copilot — explainable retrieval](#is-copilot) |
-| [Career Agent — local persistence and state machines](#career-agent) | [H₂S — ML regression and image processing](#hs-exposure-estimation) |
+| [Career Agent — local persistence and state machines](#career-agent) | [H₂S — ML regression and image processing](#h2s-exposure-estimation) |
 
 ## Selected projects
 
@@ -59,7 +59,7 @@ Research, news, jobs, startup and product ingestion with retries, idempotent per
 
 [Source and verification notes](https://github.com/rajaryan1111/graphone-intelligence-pipeline)
 
-### H₂S Exposure Estimation
+### H2S Exposure Estimation
 
 **Software research prototype** · scikit-learn, OpenCV, FastAPI
 
@@ -110,7 +110,7 @@ Explainable eligibility checks, duplicate prevention and guarded application-tra
 <img src="./assets/info-card.svg" width="440" alt="Terminal-style profile card" />
 </div>
 
-The existing SVG workflows generate these visuals from public profile data. Cached contribution totals may not be current.
+The contribution calendar is generated from public GitHub activity. The identity art and terminal card are decorative; cached contribution totals may not be current.
 
 </details>
 
